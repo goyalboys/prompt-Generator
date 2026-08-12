@@ -1,28 +1,4 @@
-# 🤖 Prompt Generator
-
-A powerful AI-powered prompt generation tool designed to help users create **high-quality, structured, and optimized prompts** for better AI responses.
-
-The application allows users to define their **AI role/persona, task, output format, and other requirements**, then generates an improved prompt using the **Google Gemini API**.
-
-## ✨ Features
-
-* 🎯 **Structured Prompt Generation** — Create prompts using predefined frameworks.
-* 💬 **Chat Refine** — Uses the Gemini API to analyze and improve user prompts.
-* 🔄 **Multiple Prompt Versions**
-
-  * V1 — Simple CRITIC
-  * V2 — System Prompt
-  * V3 — Advanced Universal
-* 👁️ **Live Preview** — See the generated prompt in real time.
-* 📋 **Copy Prompt** — Easily copy the generated prompt.
-* 💾 **Save Prompts** — Save prompts for future use.
-* 📦 **Templates** — Use predefined prompt templates.
-* 📤 **Export** — Export generated prompts.
-* 🎨 Modern dark-themed UI.
-
-## 🧠 AI Prompt Optimization
-
-The **Gemini API** is used as an intelligent prompt optimization layer.
+# The Gemini API is used as an intelligent prompt optimization layer.
 
 Instead of simply sending the user's raw question to an AI model, the application analyzes the user's requirements and generates a more **specific, structured, and context-aware prompt**.
 
@@ -43,6 +19,7 @@ AI Model
     ↓
 Better Quality Output
 ```
+<<<<<<< HEAD
 
 ### Example
 
