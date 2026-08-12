@@ -1,75 +1,136 @@
-# React + TypeScript + Vite
+# 🤖 Prompt Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A powerful AI-powered prompt generation tool designed to help users create **high-quality, structured, and optimized prompts** for better AI responses.
 
-Currently, two official plugins are available:
+The application allows users to define their **AI role/persona, task, output format, and other requirements**, then generates an improved prompt using the **Google Gemini API**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+* 🎯 **Structured Prompt Generation** — Create prompts using predefined frameworks.
+* 💬 **Chat Refine** — Uses the Gemini API to analyze and improve user prompts.
+* 🔄 **Multiple Prompt Versions**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  * V1 — Simple CRITIC
+  * V2 — System Prompt
+  * V3 — Advanced Universal
+* 👁️ **Live Preview** — See the generated prompt in real time.
+* 📋 **Copy Prompt** — Easily copy the generated prompt.
+* 💾 **Save Prompts** — Save prompts for future use.
+* 📦 **Templates** — Use predefined prompt templates.
+* 📤 **Export** — Export generated prompts.
+* 🎨 Modern dark-themed UI.
 
-## Expanding the ESLint configuration
+## 🧠 AI Prompt Optimization
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+The **Gemini API** is used as an intelligent prompt optimization layer.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Instead of simply sending the user's raw question to an AI model, the application analyzes the user's requirements and generates a more **specific, structured, and context-aware prompt**.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Workflow
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+User Input
+    ↓
+Prompt Generator
+    ↓
+Gemini API
+    ↓
+Prompt Analysis & Enhancement
+    ↓
+Optimized Prompt
+    ↓
+AI Model
+    ↓
+Better Quality Output
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Example
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+#### User Input
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+I need to prepare for an interview as I have 4.5 years of
+experience as a software developer.
 ```
-# prompt-Generator
-# prompt-Generator
+
+#### Generated Prompt
+
+```text
+You are an interviewer.
+
+## Task
+
+Prepare an interview plan for a software developer with
+4.5 years of professional experience.
+
+## Output Format
+
+JSON
+
+## Enhancement - Specificity
+
+Be specific and detailed. Cover relevant technical,
+system design, coding, and behavioral interview areas.
+
+## Enhancement - Formatting
+
+Use clear sections, bullet points, and structured output.
+
+## Enhancement - Edge Cases
+
+Include potential interview scenarios, follow-up questions,
+and difficulty progression.
+
+## Enhancement - Audience
+
+Tailor the interview preparation to a developer with
+4.5 years of professional experience.
+```
+
+This approach transforms a **simple user question into a detailed AI-ready prompt**, helping downstream AI models produce more relevant and consistent results.
+
+## 🚀 Prompt Framework
+
+The application supports different prompt-generation strategies:
+
+| Version | Framework          | Purpose                                        |
+| ------- | ------------------ | ---------------------------------------------- |
+| V1      | Simple CRITIC      | Quick prompt enhancement                       |
+| V2      | System Prompt      | Creates structured system-level instructions   |
+| V3      | Advanced Universal | Generates highly detailed and reusable prompts |
+
+## 🏗️ Core Concept
+
+```text
+                ┌──────────────────┐
+                │    User Input    │
+                └────────┬─────────┘
+                         ↓
+                ┌──────────────────┐
+                │ Prompt Generator │
+                └────────┬─────────┘
+                         ↓
+                ┌──────────────────┐
+                │   Gemini API     │
+                │ AI Optimization  │
+                └────────┬─────────┘
+                         ↓
+                ┌──────────────────┐
+                │ Optimized Prompt │
+                └────────┬─────────┘
+                         ↓
+                ┌──────────────────┐
+                │    AI Model      │
+                └────────┬─────────┘
+                         ↓
+                ┌──────────────────┐
+                │  Better Output   │
+                └──────────────────┘
+```
+
+## 🎯 Goal
+
+The goal of this project is to make **prompt engineering easier for everyone** by converting simple user requirements into structured, detailed, and AI-optimized prompts.
+
+
+![alt text](image.png)

@@ -118,7 +118,7 @@ export default function ChatPanel({ prompt, onClose, onUseFinalPrompt }: Props) 
                 {/* API Key input (shown before start) */}
                 {!started && (
                     <div className="chat-setup">
-                        <div>
+                        {/* <div>
                             <label className="form-label">Gemini API Key</label>
                             <p className="form-hint">Your key is stored locally and never sent to any server other than Google's API.</p>
                             <input
@@ -128,7 +128,7 @@ export default function ChatPanel({ prompt, onClose, onUseFinalPrompt }: Props) 
                                 onChange={(e) => handleApiKeyChange(e.target.value)}
                                 className="form-input text-sm"
                             />
-                        </div>
+                        </div> */}
                         <div className="chat-info-box">
                             <p className="text-sm font-medium text-cyan-300 mb-1">How it works</p>
                             <ol className="text-xs text-slate-400 space-y-1 list-decimal list-inside">
